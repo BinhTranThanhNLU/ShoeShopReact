@@ -187,7 +187,7 @@ const CartItem: React.FC<CartItemProps> = ({
                     </small>
                   )}
 
-                  {isUpdating && <small className="text-muted">Đang cập nhật...</small>}
+                  
                 </div>
               )}
 

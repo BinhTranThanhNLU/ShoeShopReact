@@ -11,6 +11,7 @@ export interface ProductModel {
     totalQuantity: number;
     brand: string | null;
     category: string | null;
+    images?: ProductImageModel[];
     image?: ProductImageModel[];
     variants: ProductVariantModel[];
     status: boolean;

@@ -7,4 +7,5 @@ export interface ReviewModel {
   userName: string;
   createdAt: string;
   updatedAt: string;
+  sentiment: string;
 }
